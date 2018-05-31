@@ -537,11 +537,13 @@ The Tag annotation represents a tag for the API endpoint.
 	externalDocs = @ExternalDocumentation(description = "This is the description",
  		url = "www.url.com")
 )
+```
 
 ### Tags Sample
 
 The Tags annotation creates a container of multiple tags.
 
+```java
 @Tags(value = {@Tag(name = "MusicType"),
 	@Tag(name = "Artists")},
 	refs = {"#/components/schemas/Music0",
