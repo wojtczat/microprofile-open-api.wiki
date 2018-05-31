@@ -77,7 +77,7 @@ The Extensions annotation adds custom properties to an extension.
 @Extensions(extensions = {@Extension( name = "x-header",
 	value = "The extension value")}
 )
-```java
+```
 
 ### ExternalDocumentation Sample
 
