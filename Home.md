@@ -2,7 +2,7 @@
 
 ### Callback Sample
 
-The @Callback annotation represents a callback URL that will be invoked.
+The Callback annotation represents a callback URL that will be invoked.
 
 @Callback(name = "myCallback",
 	callBackUrlExpression = "www.myurl.com",
@@ -11,7 +11,7 @@ The @Callback annotation represents a callback URL that will be invoked.
 
 ### Callbacks Sample
 
-The @Callbacks annotation represents an array of Callback URLs that can be invoked.
+The Callbacks annotation represents an array of Callback URLs that can be invoked.
 
 
 @Callbacks( value = {@Callback(name = "myCallback")})
@@ -53,7 +53,8 @@ A container that holds various reusable objects for different aspects of the Ope
 )	
 
 ### Extension Sample
-The extension annotation adds an extension with contained properties.
+
+The Extension annotation adds an extension with contained properties.
 
 @Extension( name = "x-header",
 	value = "The extension value"
@@ -61,7 +62,7 @@ The extension annotation adds an extension with contained properties.
 
 ### Extensions Sample
 
-The extensions annotation adds custom properties to an extension.
+The Extensions annotation adds custom properties to an extension.
 
 @Extensions(extensions = {@Extension( name = "x-header",
 	value = "The extension value")}
